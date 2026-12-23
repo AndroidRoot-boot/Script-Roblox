@@ -186,7 +186,8 @@ end
 section("🎯 AIMBOT")
 local _, aimState = statusCard("Aimbot", "Демонстрационный переключатель: OFF")
 local aimOn = false
-local aimButton = button(body, "Aimbot: OFF  •  нажми для переключения", 0, 0, 1, function()
+local aimButton
+ aimButton = button(body, "Aimbot: OFF  •  нажми для переключения", 0, 0, 1, function()
     aimOn = not aimOn
     aimState.Text = "Статус интерфейса: " .. (aimOn and "ON" or "OFF") .. " (без наведения)"
     aimButton.Text = "Aimbot: " .. (aimOn and "ON" or "OFF")
